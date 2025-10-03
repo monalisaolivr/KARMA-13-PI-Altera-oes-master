@@ -1,0 +1,425 @@
+ * {
+   margin: 0;
+   font-family: Arial, sans-serif;
+ }
+
+ @media (max-width: 600px) {
+
+   body {
+     margin: 0;
+     padding: 0;
+     background: url('Karma 13 Infos/Fotos/show-2.aajpg.jpg');
+     background-repeat: no-repeat;
+     background-position: center center;
+     background-attachment: fixed;
+     background-size: cover;
+     min-height: 100vh;
+     overflow-x: hidden;
+   }
+
+   /* LOGO */
+   .hero {
+     height: 2000px;
+     width: 100%;
+     background-attachment: fixed;
+     background-position: center;
+     background-repeat: no-repeat;
+     background-size: cover;
+     position: relative;
+     overflow: hidden;
+     color: rgb(0, 0, 0);
+     font-size: 24px;
+     box-sizing: border-box;
+     border-bottom-left-radius: 50px;
+     border-bottom-right-radius: 50px;
+   }
+
+   .logo {
+     width: 90%;
+     left: 50%;
+     position: absolute;
+     transform: translateX(-50%);
+     top: -12vh;
+     z-index: 1;
+   }
+
+   .logo-contaniner {
+     width: 1000px;
+     position: relative;
+   }
+
+   /* ÍCONES */
+   .social-icons {
+     display: flex;
+     position: absolute;
+     top: 21vh;
+     left: 50%;
+     z-index: 1;
+     transform: translateX(-50%);
+   }
+
+   .social-icons a {
+     padding: 5px;
+   }
+
+   .social-icons a:hover {
+     transform: scale(1.2);
+   }
+
+   /* VÍDEO YOUTUBE */
+   .video-container {
+     display: flex;
+     position: absolute;
+     width: 90%;
+     top: 142vh;
+     left: 50%;
+     transform: translateX(-50%);
+     border: 1px inset rgba(255, 255, 255, 0.329);
+     z-index: 1;
+   }
+
+   /* FLYER */
+   .poster {
+     position: absolute;
+     display: flex;
+     z-index: 10;
+     width: 91%;
+     top: 61vh;
+     left: 50%;
+     transform: translateX(-50%);
+     justify-content: center;
+   }
+
+   /* CD*/
+   .dvds {
+     display: flex;
+     position: relative;
+     top: 29vh;
+     left: 85%;
+     width: 160%;
+     height: 68%;
+     transform: translateX(-50%);
+     border-radius: 10px;
+     height: calc(var(--cd-size) + 20px);
+     overflow: visible;
+     cursor: pointer;
+     transition: transform 0.3s ease;
+   }
+
+   .dvd {
+     width: 131px;
+     height: 166px;
+     background: url('Karma 13 Infos/Icons/cd.png') no-repeat center/cover;
+     transition: none;
+   }
+
+   .dvd.in {
+     transform: translateX(0) rotate(0deg) scale(1);
+     transition: transform 4s ease, opacity 4s ease;
+   }
+
+   .dvd.left {
+     animation: entrarEsquerda 4s ease forwards;
+   }
+
+   .dvd.right {
+     animation: entrarDireita 4s ease forwards;
+   }
+
+   /* AGENDA */
+   .agenda {
+     margin: 50px 25px;
+     padding: 20px;
+     position: relative;
+     top: 230px;
+     background: rgba(0, 0, 0, 0.91);
+     border-radius: 15px;
+     align-items: center;
+     box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+     border: 2px solid rgba(255, 255, 255, 0.1);
+     animation: fadeInUp 1s ease forwards;
+     transform: translateY(-650px);
+     animation-delay: 1s;
+     animation-fill-mode: forwards;
+   }
+
+   .agenda h2 {
+     font-size: 2rem;
+     color: #f1f1f1;
+     justify-self: center;
+     margin: 13px 0;
+   }
+
+   .agenda li {
+     font-size: 1.3rem;
+     text-align: center;
+     padding: 15px;
+     border-radius: 10px;
+     background: rgba(255, 255, 255, 0.1);
+     color: #f1f1f1;
+     transition: 0.3s ease;
+   }
+
+   .agenda li:hover {
+     background: rgba(255, 255, 255, 0.2);
+     transform: translateY(-5px);
+     cursor: pointer;
+   }
+
+   .agenda ul {
+     list-style: none;
+     padding: 0;
+     margin: 0;
+     display: flex;
+     flex-direction: column;
+     gap: 15px;
+
+   }
+
+   /* HISTÓRIA */
+   .historia {
+     position: relative;
+     padding: 0px 20px;
+     min-height: 100vh;
+     background: linear-gradient(to bottom, rgba(13, 13, 13, 0) 0%, rgba(13, 13, 13, 1) 15%),
+       url("") center/cover no-repeat;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     overflow: hidden;
+   }
+
+   .historia .overlay {
+     position: absolute;
+     top: 0;
+     left: 0;
+     width: 100%;
+     height: 100%;
+     filter: brightness(0.3) blur(2px);
+     z-index: 0;
+   }
+
+
+   .historia::before {
+     content: "";
+     position: absolute;
+     top: 0;
+     left: 0;
+     width: 100%;
+     height: 100%;
+     z-index: 0;
+   }
+
+   .historia h2 {
+     font-size: 2rem;
+     color: #fff;
+     text-transform: uppercase;
+     letter-spacing: 3px;
+     text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.8);
+     position: relative;
+     z-index: 1;
+     animation: fadeInDown 1s ease forwards;
+     transform: translateY(-50px);
+     padding-bottom: 10px;
+     border-bottom: 3px solid #fff;
+     display: inline-block;
+   }
+
+   .historia .content {
+     max-width: 900px;
+     text-align: center;
+     position: relative;
+     z-index: 1;
+   }
+
+   .historia p {
+     max-width: 700px;
+     margin: 40px auto;
+     padding: 32px 36px 32px 36px;
+     border-radius: 24px;
+     background: linear-gradient(135deg, #23232396 60%, #576bdd56 100%);
+     color: #f1f1f1;
+     font-family: "Poppins", sans-serif;
+     font-size: 1.18rem;
+     line-height: 1.9;
+     text-align: center;
+     box-shadow: 0 8px 32px rgba(0, 0, 0, 0.11),
+       0 0 0 4px #3e7cf02a inset;
+     border: 2px solid #bae0db8f;
+     transition: transform 0.3s cubic-bezier(.4, 2, .3, 1), box-shadow 0.3s cubic-bezier(.4, 2, .3, 1);
+     animation: fadeInText 1s ease forwards;
+     opacity: 0;
+     transform: translateY(40px) scale(0.98);
+     animation-delay: 0.5s;
+     animation-fill-mode: forwards;
+     position: relative;
+   }
+
+   /* CARROSEL FOTOS*/
+   .carousel-novo {
+     position: relative;
+     margin: 40px auto 0 auto;
+     border-radius: 16px;
+     box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
+     display: flex;
+     align-items: center;
+   }
+
+   .carousel-imgs {
+     display: flex;
+     transition: transform 0.7s cubic-bezier(.77, 0, .18, 1);
+     width: 400px;
+     gap: 10px;
+   }
+
+   .carousel-img {
+     min-width: 100%;
+     height: 300px;
+     object-fit: cover;
+     border-radius: 16px;
+     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+     user-select: none;
+   }
+
+   .carousel-btn {
+     background: rgba(0, 0, 0, 0.4);
+     color: #fff;
+     border: none;
+     font-size: 2rem;
+     padding: 0 12px;
+     cursor: pointer;
+     border-radius: 50%;
+     z-index: 2;
+     transition: background 0.3s;
+   }
+
+   .carousel-btn:hover {
+     background: rgba(0, 0, 0, 0.7);
+   }
+
+   .carousel-btn.prev {
+     margin-right: 30px;
+   }
+
+   .carousel-btn.next {
+     margin-left: 10px;
+   }
+
+   /* FOOTER */
+   footer {
+     font-variant-caps: all-petite-caps;
+     color: white;
+     text-align: center;
+     padding: 5px 0;
+     background-color: black;
+   }
+
+   /* KEY FRAMES */
+   @keyframes girar {
+     0% {
+       opacity: 0;
+       transform: rotate(0deg) scale(0.5);
+     }
+
+     50% {
+       opacity: 1;
+       transform: rotate(360deg) scale(1.1);
+     }
+
+     100% {
+       opacity: 1;
+       transform: rotate(720deg) scale(1);
+     }
+   }
+
+   @keyframes juntar {
+     0% {
+       opacity: 0;
+       transform: scale(0.5);
+     }
+
+     50% {
+       opacity: 1;
+       transform: scale(1);
+     }
+
+     100% {
+       opacity: 1;
+       transform: scale(1);
+     }
+   }
+
+   @keyframes entrarEsquerda {
+     0% {
+       opacity: 0;
+       transform: translateX(-600px) rotate(-720deg) scale(0.5);
+     }
+
+     100% {
+       opacity: 1;
+       transform: translateX(0) rotate(0deg) scale(1);
+     }
+   }
+
+   @keyframes entrarDireita {
+     0% {
+       opacity: 0;
+       transform: translateX(600px) rotate(720deg) scale(0.5);
+     }
+
+     100% {
+       opacity: 1;
+       transform: translateX(0) rotate(0deg) scale(1);
+     }
+
+   }
+
+   @keyframes entrarEsquerda {
+     0% {
+       opacity: 0;
+       transform: translateX(-200px) rotate(0deg) scale(0.5);
+     }
+
+     100% {
+       opacity: 1;
+       transform: translateX(0) rotate(720deg) scale(1);
+     }
+   }
+
+   @keyframes entrarDireita {
+     0% {
+       opacity: 0;
+       transform: translateX(200px) rotate(0deg) scale(0.5);
+     }
+
+     100% {
+       opacity: 1;
+       transform: translateX(0) rotate(720deg) scale(1);
+     }
+   }
+
+   .esquerda {
+     animation: entrarEsquerda 1.2s ease forwards;
+   }
+
+   .direita {
+     animation: entrarDireita 1.2s ease forwards;
+   }
+
+   @keyframes fadeInText {
+     0% {
+       opacity: 0;
+       transform: translateY(40px) scale(0.98);
+     }
+
+     60% {
+       opacity: 0.7;
+       transform: translateY(-8px) scale(1.02);
+     }
+
+     100% {
+       opacity: 1;
+       transform: translateY(0) scale(1);
+     }
+   }
+ }
